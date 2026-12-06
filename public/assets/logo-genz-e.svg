@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120" role="img" aria-label="GenZ-è">
+  <!-- Top-right orbital swoosh matching GenZ-è card -->
+  <path d="M126 42 C188 10, 306 -4, 336 18 C346 26, 342 40, 326 49 C334 39, 336 28, 325 22 C298 6, 192 18, 126 42 Z" fill="#16140F"/>
+  <!-- Bottom-left orbital swoosh -->
+  <path d="M188 85 C124 114, 24 122, 12 100 C6 90, 14 78, 34 69 C22 79, 17 90, 25 97 C40 112, 128 104, 188 85 Z" fill="#16140F"/>
+  <!-- Main wordmark: bold serif GenZ- + italic accented è -->
+  <text x="180" y="82" text-anchor="middle" fill="#16140F" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="66" letter-spacing="-1.5">
+    <tspan>GenZ-</tspan><tspan font-style="italic" dx="-2">è</tspan>
+  </text>
+</svg>

@@ -1,0 +1,260 @@
+{
+  "stories": [
+    {
+      "eye": "Now live",
+      "title": "leather JACKET",
+      "sub": "Rs. 1349.00",
+      "href": "/collections/racing-jacket-1",
+      "cta": "Buy now",
+      "media": {
+        "type": "video",
+        "src": "https://www.ydwc.co.in/cdn/shop/videos/c/vp/306a9e7c433c41cc8f70ed2ef7a5fa7b/306a9e7c433c41cc8f70ed2ef7a5fa7b.HD-1080p-2.5Mbps-102152364.mp4?v=0",
+        "poster": "https://www.ydwc.co.in/cdn/shop/files/preview_images/306a9e7c433c41cc8f70ed2ef7a5fa7b.thumbnail.0000000000.jpg?v=1795198873&width=1440"
+      }
+    },
+    {
+      "eye": "Now live",
+      "title": "Henley",
+      "sub": "",
+      "href": "/collections/t-shirts",
+      "cta": "Buy now",
+      "media": {
+        "type": "video",
+        "src": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-hero-2-d.mp4?v=118792423839300464091795524386",
+        "poster": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-hero-2-d.jpg?v=116308670506899647561795524395"
+      }
+    },
+    {
+      "eye": "Now live",
+      "title": "CNY JAcket",
+      "sub": "Boxy fit",
+      "href": "/collections/cny-jacket",
+      "cta": "Buy now",
+      "media": {
+        "type": "video",
+        "src": "https://www.ydwc.co.in/cdn/shop/videos/c/vp/a4a137afb4b24ce6aad44c87ce6c4012/a4a137afb4b24ce6aad44c87ce6c4012.HD-720p-1.6Mbps-102152869.mp4?v=0",
+        "poster": "https://www.ydwc.co.in/cdn/shop/files/preview_images/a4a137afb4b24ce6aad44c87ce6c4012.thumbnail.0000000000.jpg?v=1795199236&width=1440"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "name": "Racing jackets",
+      "href": "/collections/racing-jacket-1",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-black-boxy-fit-synthetic-leather-jacket.jpg?v=116727740709032099161795524393"
+    },
+    {
+      "name": "CNY jackets",
+      "href": "/collections/cny-jacket",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-olivegreen-chinese-jacket-luxury-tang-streetwear-cny-edition.jpg?v=23399330354803685731795524393"
+    },
+    {
+      "name": "Tees",
+      "href": "/collections/t-shirts",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-black-henley-tshirt.jpg?v=32292660874179983121795524404"
+    },
+    {
+      "name": "Combo Offer",
+      "href": "/collections/combo-offer",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-combo-premium-racing-collection-black-ferrari-boxy-fit-leather-jacket.jpg?v=93686058297216356191795524394"
+    },
+    {
+      "name": "Shirts",
+      "href": "/collections/shirt",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-brown-gauze-shirt-boxy-fit.jpg?v=168038106864067133551795524403"
+    },
+    {
+      "name": "Hoodies",
+      "href": "/collections/hoodies",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-white-spidermen-edition-zipper-hoodie.jpg?v=74129373419136247341795524388"
+    },
+    {
+      "name": "Trackpants",
+      "href": "/collections/sweatshirt",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/ai-toji-pants-barrel-fit-baggy-pant.jpg?v=131655787744102236241795524388"
+    }
+  ],
+  "grids": [
+    {
+      "heading": "NEW ARRIVAL",
+      "sub": "Shop now",
+      "moreHref": "/collections/all",
+      "handles": [
+        "premium-racing-collection-black-ferrari-boxy-fit-leather-jacket",
+        "premium-leather-jacket-collection-boxy-fit-black-brown-copy",
+        "premium-racing-collection-black-ferrari-boxy-fit-leather-jacket-copy-1",
+        "premium-leather-jacket-collection-boxy-fit-white-black",
+        "premium-racing-collection-black-ferrari-boxy-fit-leather-jacket-copy",
+        "ferrari-duo-pack-black-red-white-f1-racing-jackets"
+      ]
+    },
+    {
+      "heading": "BEST SELLERS",
+      "sub": "Shop now",
+      "moreHref": "/collections/all",
+      "handles": [
+        "white-henley-tshirt",
+        "black-parachute-f1-ferrari-jacket",
+        "toji-pants-barrel-fit-baggy-pant",
+        "basic-synthetic-leather-jacket",
+        "black-henley-tshirt",
+        "brown-gauze-shirt-boxy-fit"
+      ]
+    },
+    {
+      "heading": "WAFFLE COLLECTION",
+      "sub": "Shop now",
+      "moreHref": "/collections/all",
+      "handles": [
+        "beige-signature-print-waffle-henley-copy",
+        "cream-signature-print-waffle-henley-copy-1",
+        "dark-grey-signature-print-waffle-henley",
+        "cream-floral-waffle-henley-t-shirt",
+        "products-white-waffle-henley-tshirt",
+        "cream-waffle-henley-tshirt"
+      ]
+    },
+    {
+      "heading": "SHIRTS",
+      "sub": "Shop now",
+      "moreHref": "/collections/all",
+      "handles": [
+        "brown-gauze-shirt-boxy-fit",
+        "pista-gauze-shirt-boxy-fit",
+        "royal-blue-gauze-shirt-boxy-fit-copy",
+        "white-gauze-shirt-boxy-fit",
+        "black-gauze-shirt-boxy-fit",
+        "sky-blue-gauze-shirt-boxy-fit"
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "video": "https://www.ydwc.co.in/cdn/shop/videos/c/vp/a714f068a07d4439bcbf0761d3c8d43a/a714f068a07d4439bcbf0761d3c8d43a.HD-1080p-2.5Mbps-86302360.mp4?v=0",
+      "poster": "https://www.ydwc.co.in/cdn/shop/files/preview_images/a714f068a07d4439bcbf0761d3c8d43a.thumbnail.0000000000.jpg?v=1781190822&width=540",
+      "name": "Black Waffle Henley T-Shirt, Oversized Boxy Fit",
+      "price": "Rs. 799.00",
+      "mrp": "Rs. 1,599.00",
+      "off": "50% OFF",
+      "thumb": "https://www.ydwc.co.in/cdn/shop/files/WhatsAppImage2026-08-08at5.27.13PM.jpg?crop=center&height=120&v=1786192754&width=120",
+      "url": "/products/black-waffle-henley-tshirt"
+    },
+    {
+      "video": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-2.mp4?v=71543741496578810031795524389",
+      "poster": "https://www.ydwc.co.in/cdn/shop/files/WhatsAppImage2026-09-22at9.27.38PM.jpg?v=1790092732&width=540",
+      "name": "Blue & Pink Ringer Tee for Men",
+      "price": "Rs. 649.00",
+      "mrp": "Rs. 1,199.00",
+      "off": "45% OFF",
+      "thumb": "https://www.ydwc.co.in/cdn/shop/files/IMG_7131.png?crop=center&height=120&v=1787934714&width=120",
+      "url": "/products/blue-red-ringer-tee-for-men-copy"
+    },
+    {
+      "video": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-3.mp4?v=29524410800507618281795524392",
+      "poster": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-3.jpg?v=600347883166674951795524395",
+      "name": "Olive Green CNY Jacket, Mandarin Style Oversized",
+      "price": "Rs. 1,499.00",
+      "mrp": "Rs. 3,999.00",
+      "off": "62% OFF",
+      "thumb": "https://www.ydwc.co.in/cdn/shop/files/Olive-Green-CNY-Jacket-2.webp?crop=center&height=120&v=1784818133&width=120",
+      "url": "/products/olivegreen-chinese-jacket-luxury-tang-streetwear-cny-edition"
+    },
+    {
+      "video": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-5.mp4?v=81660466885719636201795524390",
+      "poster": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-5.jpg?v=141648885647182443101795524395",
+      "name": "White Gauze Shirt, Boxy Fit",
+      "price": "Rs. 999.00",
+      "mrp": "Rs. 1,799.00",
+      "off": "44% OFF",
+      "thumb": "https://www.ydwc.co.in/cdn/shop/files/image0_28119b3e-0751-4f3d-a462-abae0646234f.png?crop=center&height=120&v=1776263508&width=120",
+      "url": "/products/white-gauze-shirt-boxy-fit"
+    },
+    {
+      "video": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-6.mp4?v=27215673420744771151795524392",
+      "poster": "https://www.ydwc.co.in/cdn/shop/t/30/assets/cv-reel-6.jpg?v=78890514933171781561795524395",
+      "name": "Black Henley T-Shirt for Men",
+      "price": "Rs. 799.00",
+      "mrp": "Rs. 1,599.00",
+      "off": "50% OFF",
+      "thumb": "https://www.ydwc.co.in/cdn/shop/files/image0_d39237ba-ed1f-4e90-ad35-7a4d397c2d38.png?crop=center&height=120&v=1776263691&width=120",
+      "url": "/products/black-henley-tshirt"
+    }
+  ],
+  "reviewsCount": 0,
+  "reviewsSample": [],
+  "stores": [],
+  "stickyCats": [
+    {
+      "title": "Jackets",
+      "href": "/collections/racing-jacket-1",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-cat-jackets.jpg?v=67138546401972909501795524395"
+    },
+    {
+      "title": "Tees",
+      "href": "/collections/t-shirts",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-cat-tees.jpg?v=126956436181109793411795524394"
+    },
+    {
+      "title": "Shirts",
+      "href": "/collections/shirt",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-cat-shirts.jpg?v=67407316244227568821795524394"
+    },
+    {
+      "title": "Trackpants",
+      "href": "/collections/sweatshirt",
+      "img": "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-cat-trackpants.jpg?v=47678034905131003291795524393"
+    }
+  ],
+  "marqueeImgs": [
+    "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-mq-1.jpg?v=52305295128594660611795524394",
+    "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-mq-2.jpg?v=51913877388198344371795524393",
+    "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-mq-3.jpg?v=30729546848041666111795524393",
+    "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-mq-4.jpg?v=60886343788257248821795524393",
+    "https://www.ydwc.co.in/cdn/shop/t/30/assets/fv-mq-5.jpg?v=142917818646707924281795524393"
+  ],
+  "ydwcConfig": "{\n    routes: {\n      root: \"\\/\",\n      cart: \"\\/cart\",\n      cartAdd: \"\\/cart\\/add\",\n      cartChange: \"\\/cart\\/change\",\n      cartUpdate: \"\\/cart\\/update\",\n      search: \"\\/search\",\n      predictive: \"\\/search\\/suggest\",\n      allProducts: \"\\/collections\\/all\",\n      account: \"\\/account\",\n      login: \"\\/account\\/login\"\n    },\n    moneyFormat: \"Rs. {{amount}}\",\n    codFee: 150,\n    waNumber: \"919082230106\",\n    waText: \"Hi YDWC, I have a question about an order.\",\n    waButton: true,\n    cartCount: 0,\n    cartNote: \"Free shipping on prepaid. Cash on delivery is charged at the door.\",\n    emp",
+  "reviews": [
+    {
+      "quote": "The quality is amazing seriously I didn't thought first that I will receive quality this good",
+      "author": "The quality is amazing seriously I didn't thought first that I will receive quality this good Prasad Chavhan Premium Collection, Black Racing & Boxy Fit Leather Jacket",
+      "product": "",
+      "raw": "The quality is amazing seriously I didn't thought first that I will receive quality this good Prasad Chavhan Premium Collection, Black Racing & Boxy Fit Leather Jacket"
+    },
+    {
+      "quote": "The fit , cloth quality, the way you can style it absolutely a must have tee for men would deffo recomend my friends to buy from here",
+      "author": "The fit , cloth quality, the way you can style it absolutely a must have tee for men would deffo recomend my friends to buy from here Vss Charan Black Henley T-Shirt for Men",
+      "product": "",
+      "raw": "The fit , cloth quality, the way you can style it absolutely a must have tee for men would deffo recomend my friends to buy from here Vss Charan Black Henley T-Shirt for Men"
+    },
+    {
+      "quote": "It's good, even suitable in chill weathers, good quality for the money taken, It's great for beginners",
+      "author": "It's good, even suitable in chill weathers, good quality for the money taken, It's great for beginners Suhas Racing Duo Pack, Black & Trio Colour Jackets",
+      "product": "",
+      "raw": "It's good, even suitable in chill weathers, good quality for the money taken, It's great for beginners Suhas Racing Duo Pack, Black & Trio Colour Jackets"
+    },
+    {
+      "quote": "Amazing fit, stretchy breathable material. Received too many compliments",
+      "author": "Amazing fit, stretchy breathable material. Received too many compliments Muhammad Afnan White Henley T-Shirt for Men",
+      "product": "",
+      "raw": "Amazing fit, stretchy breathable material. Received too many compliments Muhammad Afnan White Henley T-Shirt for Men"
+    },
+    {
+      "quote": "It's actually great and impressive than i thought it would be.",
+      "author": "It's actually great and impressive than i thought it would be. Atharv Toji Rope Black Pants, Barrel Fit Cotton Sweatpants",
+      "product": "",
+      "raw": "It's actually great and impressive than i thought it would be. Atharv Toji Rope Black Pants, Barrel Fit Cotton Sweatpants"
+    },
+    {
+      "quote": "Loved it looking forward to buy more items from YDWC!",
+      "author": "Loved it looking forward to buy more items from YDWC! sanil naik Premium Collection, Black Racing & Boxy Fit Leather Jacket",
+      "product": "",
+      "raw": "Loved it looking forward to buy more items from YDWC! sanil naik Premium Collection, Black Racing & Boxy Fit Leather Jacket"
+    }
+  ],
+  "waNumber": "",
+  "contact": {
+    "whatsapp": "919978656723",
+    "email": "genze.surat@gmail.com",
+    "phone": "+919978656723"
+  }
+}
